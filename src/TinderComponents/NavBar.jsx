@@ -1,0 +1,51 @@
+import React from 'react'
+
+const NavBar = () => {
+  return (
+    <div>
+        <div className="navbar bg-base-300 shadow-sm">
+        <div className="flex-1">
+          <a className="btn btn-ghost text-xl">DevTinder</a>
+        </div>
+        
+        <div className="flex gap-10">
+          
+          <div className="dropdown dropdown-end mx-8">
+            <div
+              tabIndex={0}
+              role="button"
+              className="btn btn-ghost btn-circle avatar"
+            >
+              <div className="w-15 rounded-full">
+                <img className="mr-26"
+                  alt="Tailwind CSS Navbar component "
+                  src="https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp"
+                />
+                
+              </div>  
+            </div>
+            <ul
+              tabIndex={0}
+              className="menu menu-lg dropdown-content bg-base-200 rounded-box z-1 mt-3 w-55 p-4 shadow"
+            >
+              <li>
+                <a className="justify-between font-bold">
+                  Profile
+                  <span className="badge">New</span>
+                </a>
+              </li>
+              <li>
+                <a>Settings</a>
+              </li>
+              <li>
+                <a>Logout</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  )
+}
+
+export default NavBar

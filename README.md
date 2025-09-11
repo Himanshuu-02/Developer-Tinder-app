@@ -14,4 +14,12 @@ Currently, two official plugins are available:
 # Feature-
      -Create a vite project
      -Install tailwind library
-     
+     -Install daisy UI
+     -connet it with our project
+     -get a navBar cpmponent from there 
+     -adjust it an shown in ui
+     -install react router dom for routing the pages
+     -create a main body component
+     -create routes for diffrent pages by this way
+     -BrowseRouter>Routes>Route>inside it create different route as like children
+     -create a <Outlet> component for showing the children component
